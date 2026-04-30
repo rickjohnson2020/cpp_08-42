@@ -31,7 +31,6 @@ int main() {
 		std::vector<int>::iterator it2 = easyfind(v, 50);
 		std::cout << "Found in vector: " << *it2 << "["
 				  << std::distance(v.begin(), it2) << "]" << std::endl;
-		
 	} catch (const std::exception& e) {
 		std::cout << "Vector error: " << e.what() << std::endl;
 	}

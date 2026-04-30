@@ -37,7 +37,7 @@ int Span::shortestSpan() const {
 
 	int minSpan = tmp[1] - tmp[0];
 
-	for (size_t i = 1; i < tmp.size(); i++) {
+	for (size_t i = 2; i < tmp.size(); i++) {
 		int diff = tmp[i] - tmp[i - 1];
 		if (diff < minSpan)
 			minSpan = diff;
